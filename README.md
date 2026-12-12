@@ -1,22 +1,5 @@
 <h1 align="center">Hi 👋, I'm Hybrid</h1>
-<h3 align="center">A person who likes to learn</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=hybridvamp&label=Profile%20views&color=0e75b6&style=flat" alt="hybridvamp" /> </p>
-
-
-- 🔭 I’m currently working on **BioLinks Bot**
-
-- 🌱 I’m currently learning **Pyrogram, Telethon, Django and CEH**
-
-- 👯 I’m looking to collaborate on **Miss Fidha Bot**
-
-- 👨‍💻 All of my projects are available at [https://github.com/hybridvamp](https://github.com/hybridvamp)
-
-- 📝 I regularly write updates on [https://t.me/hybrid_bots](https://t.me/hybrid_bots)
-
-- 📫 How to reach me **https://t.me/hybrid_vamp**
-
-- ⚡ Fun fact **I think i know nothing**
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
